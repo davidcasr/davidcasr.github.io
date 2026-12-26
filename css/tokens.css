@@ -1,0 +1,55 @@
+/**
+ * GENERATED FILE — do not edit by hand.
+ * Source of truth: davidcasr-design-system/tokens/*.json
+ * Regenerate with `npm run build` in that repo and copy this file back.
+ */
+:root {
+  --black-2: #101010;
+  --black-3: #161616;
+  --black-4: #202020;
+  --black-5: #2a2a2a;
+  --black: #080808;
+  --black-hero: #0a0a0a;
+  --nav-bg: rgba(8,8,8,0.95);
+  --orange-2: #FF6330;
+  --orange: #E84E0F;
+  --orange-dim: rgba(232,78,15,0.10);
+  --orange-bd: rgba(232,78,15,0.22);
+  --on-orange: #ffffff;
+  --white: #EDEBE7;
+  --white-dim: rgba(237,235,231,0.72);
+  --white-faint: rgba(237,235,231,0.40);
+  --term-bg: #0d0d0d;
+  --term-bar: #1c1c1c;
+  --term-border: #252525;
+  --term-divider: #222222;
+  --term-text: #e8e8e8;
+  --term-dim: #555555;
+  --term-key: #888888;
+  --term-red: #ff5f57;
+  --term-yellow: #febc2e;
+  --term-green: #28c840;
+  --term-flag: #d2a8ff;
+  --term-arg: #79c0ff;
+  --term-str: #a8cc8c;
+  --term-num: #f0883e;
+  --term-radius: 10px;
+  --term-shadow: 0 32px 80px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.04);
+  --ff: 'Red Hat Text', sans-serif;
+  --fd: 'Red Hat Display', sans-serif;
+  --mono: 'Red Hat Mono', monospace;
+  --fs-hero: clamp(84px, 13.75vw, 176px);
+  --fs-hero-long: clamp(64px, 10.9vw, 136px);
+  --fs-title: clamp(28px, 4.5vw, 52px);
+  --container: 1200px;
+  --gutter: 48px;
+  --gutter-sm: 20px;
+  --section: 96px;
+  --section-sm: 64px;
+  --dur-fast: 0.2s;
+  --dur-lift: 0.22s;
+  --dur-base: 0.25s;
+  --dur-line: 0.3s;
+  --dur-nav: 0.35s;
+  --dur-reveal: 0.55s;
+}
