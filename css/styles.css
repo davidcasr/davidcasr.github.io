@@ -11,13 +11,19 @@
   --white:        #EDEBE7;
   --white-dim:    rgba(237,235,231,0.72);
   --white-faint:  rgba(237,235,231,0.40);
-  --ff:           'Syne', sans-serif;
-  --mono:         'JetBrains Mono', monospace;
+  --ff:           'Red Hat Text', sans-serif;
+  --fd:           'Red Hat Display', sans-serif;
+  --mono:         'Red Hat Mono', monospace;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
 body { background: var(--black); color: var(--white); font-family: var(--ff); overflow-x: hidden; }
+
+/* ─── TITULARES ─── */
+.hero-name, .nav-logo-text, .section-title, .exp-company, .edu-degree,
+.proj-name, .contact-email, .cc-title, .topic-title, .step-title,
+.price-amount, .timeline-title { font-family: var(--fd); }
 
 /* ─── CONTAINER ─── */
 .container {
@@ -61,7 +67,7 @@ nav.visible {
 }
 .nav-logo img { width: 28px; height: 28px; object-fit: contain; }
 .nav-logo-text {
-  font-family: var(--ff);
+  font-family: var(--fd);
   font-size: 15px;
   font-weight: 700;
   color: var(--white);
@@ -185,7 +191,7 @@ nav.visible {
 .hero-inner {
   position: relative; z-index: 1;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
   gap: 56px;
   align-items: center;
 }
@@ -208,8 +214,8 @@ nav.visible {
 @keyframes pulse { 0%,100%{opacity:1}50%{opacity:.25} }
 
 .hero-name {
-  font-size: clamp(56px, 9.5vw, 118px);
-  font-weight: 800; line-height: 0.93;
+  font-size: clamp(84px, 13.75vw, 176px);
+  font-weight: 900; line-height: 0.86;
   letter-spacing: -0.04em;
   margin-bottom: 28px;
   animation: fadeUp 0.6s ease 0.1s both;
@@ -297,7 +303,7 @@ nav.visible {
   border-radius: 10px;
   overflow: hidden;
   box-shadow: 0 32px 80px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.04);
-  font-family: 'JetBrains Mono', monospace;
+  font-family: var(--mono);
   height: 368px;
   display: flex;
   flex-direction: column;
@@ -730,7 +736,7 @@ footer .container {
   .pub-link { width: fit-content; }
 }
 @media (max-width: 480px) {
-  .hero-name { font-size: 46px; }
+  .hero-name { font-size: 78px; }
   .term-window { height: 220px; }
   .hero-bottom { flex-direction: column; align-items: flex-start; }
   .hero-divider { display: none; }
