@@ -5,7 +5,7 @@
 .hero-inner--single {
   grid-template-columns: 1fr;
 }
-.coaching-hero .hero-name { font-size: clamp(64px, 10.9vw, 136px); line-height: 1; }
+.coaching-hero .hero-name { font-size: var(--fs-hero-long); line-height: 1; }
 
 .btn-ghost {
   display: inline-flex; align-items: center; gap: 10px;
@@ -14,7 +14,7 @@
   text-decoration: none; padding: 14px 28px;
   background: transparent; color: var(--white);
   border: 1px solid var(--black-5);
-  font-weight: 700; transition: all 0.22s;
+  font-weight: 700; transition: all var(--dur-lift);
 }
 .btn-ghost:hover { border-color: var(--orange); color: var(--orange); }
 
@@ -27,12 +27,12 @@
 }
 .topic-card {
   background: var(--black-3); padding: 32px 28px;
-  position: relative; overflow: hidden; transition: background 0.25s;
+  position: relative; overflow: hidden; transition: background var(--dur-base);
 }
 .topic-card::before {
   content: ''; position: absolute;
   top: 0; left: 0; width: 2px; height: 0;
-  background: var(--orange); transition: height 0.3s ease;
+  background: var(--orange); transition: height var(--dur-line) ease;
 }
 .topic-card:hover { background: var(--black-2); }
 .topic-card:hover::before { height: 100%; }
@@ -40,7 +40,7 @@
   display: flex; align-items: center; justify-content: center;
   width: 44px; height: 44px; margin-bottom: 20px;
   border: 1px solid var(--black-5); color: var(--white-dim);
-  transition: border-color 0.25s, color 0.25s;
+  transition: border-color var(--dur-base), color var(--dur-base);
 }
 .topic-card:hover .topic-icon { border-color: var(--orange-bd); color: var(--orange); }
 .topic-icon svg { width: 20px; height: 20px; }
@@ -60,7 +60,7 @@
 }
 .step-card {
   background: var(--black-2); border: 1px solid var(--black-4);
-  padding: 32px 28px; transition: border-color 0.25s;
+  padding: 32px 28px; transition: border-color var(--dur-base);
 }
 .step-card:hover { border-color: var(--orange-bd); }
 .step-num {
