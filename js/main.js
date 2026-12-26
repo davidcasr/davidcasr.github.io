@@ -259,3 +259,6 @@ document.querySelectorAll('.exp-item, .proj-card, .edu-card, .contact-card, .pub
 
   loop();
 }());
+
+// ── Año del pie de página ──
+document.querySelectorAll('.js-year').forEach(el => { el.textContent = new Date().getFullYear(); });
