@@ -4,6 +4,13 @@
 html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
 body { background: var(--black); color: var(--white); font-family: var(--ff); overflow-x: hidden; }
 
+/* ─── FOCO DE TECLADO ─── */
+:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+/* La tarjeta siguiente no debe tapar el borde */
+.proj-card-link:focus-visible { z-index: 1; }
+/* La nav está oculta arriba del todo: se muestra si el foco entra en ella */
+nav:has(:focus-visible) { opacity: 1; transform: translateY(0); pointer-events: all; }
+
 /* ─── TITULARES ─── */
 .hero-name, .nav-logo-text, .section-title, .exp-company, .edu-degree,
 .proj-name, .contact-email, .cc-title, .topic-title, .step-title,
@@ -99,7 +106,7 @@ nav.visible {
 
 .lang-toggle {
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--white-dim);
@@ -269,7 +276,7 @@ nav.visible {
 }
 @keyframes scan { to { left: 100%; } }
 .hero-scroll span {
-  font-family: var(--mono); font-size: 9px;
+  font-family: var(--mono); font-size: 10px;
   letter-spacing: 0.18em; text-transform: uppercase;
   color: var(--white-faint);
 }
@@ -395,7 +402,7 @@ nav.visible {
 .exp-item:hover { border-bottom-color: var(--orange-bd); }
 .exp-period {
   font-family: var(--mono); font-size: 12px;
-  letter-spacing: 0.1em; color: var(--white-faint);
+  letter-spacing: 0.1em; color: var(--white-dim);
   text-transform: uppercase; margin-bottom: 8px;
 }
 .exp-company {
@@ -440,9 +447,9 @@ nav.visible {
 .edu-card:hover::after { transform: scaleX(1); }
 
 .edu-year {
-  font-family: var(--mono); font-size: 9px;
+  font-family: var(--mono); font-size: 10px;
   letter-spacing: 0.14em; text-transform: uppercase;
-  color: var(--orange); opacity: 0.7; margin-bottom: 20px;
+  color: var(--orange); margin-bottom: 20px;
 }
 .edu-degree {
   font-size: 18px; font-weight: 700;
@@ -453,11 +460,11 @@ nav.visible {
   letter-spacing: 0.06em; color: var(--white-dim); margin-bottom: 16px;
 }
 .edu-note {
-  font-size: 16px; line-height: 1.7; color: var(--white-faint);
+  font-size: 16px; line-height: 1.7; color: var(--white-dim);
 }
 .edu-badge {
   display: inline-block; margin-top: 14px;
-  font-family: var(--mono); font-size: 9px;
+  font-family: var(--mono); font-size: 10px;
   letter-spacing: 0.1em; text-transform: uppercase;
   color: var(--orange); background: var(--orange-dim);
   border: 1px solid var(--orange-bd); padding: 4px 10px;
@@ -482,13 +489,13 @@ nav.visible {
 .proj-card:hover { background: var(--black-2); }
 .proj-card:hover::before { height: 100%; }
 .proj-num {
-  font-family: var(--mono); font-size: 9px;
+  font-family: var(--mono); font-size: 10px;
   letter-spacing: 0.16em; color: var(--orange);
-  opacity: 0.45; margin-bottom: 26px;
+  margin-bottom: 26px;
 }
 .proj-status {
   display: inline-flex; align-items: center; gap: 6px;
-  font-family: var(--mono); font-size: 8px;
+  font-family: var(--mono); font-size: 10px;
   letter-spacing: 0.14em; text-transform: uppercase;
   color: var(--orange); margin-bottom: 10px;
 }
@@ -503,16 +510,16 @@ nav.visible {
   margin-bottom: 6px; line-height: 1.2;
 }
 .proj-type {
-  font-family: var(--mono); font-size: 9px;
+  font-family: var(--mono); font-size: 10px;
   letter-spacing: 0.12em; text-transform: uppercase;
-  color: var(--white-faint); margin-bottom: 16px;
+  color: var(--white-dim); margin-bottom: 16px;
 }
 .proj-desc {
   font-size: 16px; line-height: 1.7; color: var(--white-dim);
 }
 .proj-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 22px; }
 .proj-tag {
-  font-family: var(--mono); font-size: 9px;
+  font-family: var(--mono); font-size: 10px;
   letter-spacing: 0.08em; text-transform: uppercase;
   color: var(--orange-2);
   background: var(--orange-dim); border: 1px solid var(--orange-bd);
@@ -554,7 +561,7 @@ nav.visible {
 .pub-item:hover { padding-left: 12px; }
 .pub-year {
   font-family: var(--mono); font-size: 10px;
-  letter-spacing: 0.08em; color: var(--white-faint);
+  letter-spacing: 0.08em; color: var(--white-dim);
   text-transform: uppercase; padding-top: 2px; white-space: nowrap;
 }
 .pub-title {
@@ -563,10 +570,10 @@ nav.visible {
 }
 .pub-venue {
   font-family: var(--mono); font-size: 10px;
-  letter-spacing: 0.08em; color: var(--white-faint); text-transform: uppercase;
+  letter-spacing: 0.08em; color: var(--white-dim); text-transform: uppercase;
 }
 .pub-link {
-  font-family: var(--mono); font-size: 9px;
+  font-family: var(--mono); font-size: 10px;
   letter-spacing: 0.12em; text-transform: uppercase;
   color: var(--orange); text-decoration: none;
   padding: 6px 14px; border: 1px solid var(--orange-bd);
@@ -606,7 +613,7 @@ nav.visible {
 .cc-label {
   font-family: var(--mono); font-size: 10px;
   letter-spacing: 0.14em; text-transform: uppercase;
-  color: var(--white-faint); margin-bottom: 4px;
+  color: var(--white-dim); margin-bottom: 4px;
 }
 .cc-title { font-size: 16px; font-weight: 600; color: var(--white); }
 .cc-arrow { font-size: 18px; color: var(--orange); flex-shrink: 0; }
@@ -623,7 +630,7 @@ nav.visible {
 .social-label {
   font-family: var(--mono); font-size: 10px;
   letter-spacing: 0.2em; text-transform: uppercase;
-  color: var(--white-faint); flex-shrink: 0;
+  color: var(--white-dim); flex-shrink: 0;
 }
 .social-links { display: flex; flex-wrap: wrap; gap: 10px; }
 .social-link {
@@ -650,7 +657,7 @@ footer .container {
 .footer-brand span { color: var(--orange); }
 .footer-copy {
   font-family: var(--mono); font-size: 10px;
-  letter-spacing: 0.12em; text-transform: uppercase; color: var(--white-faint);
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--white-dim);
 }
 
 /* ─── LOAD MORE ─── */

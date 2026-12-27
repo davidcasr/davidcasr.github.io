@@ -8,7 +8,7 @@ paths:
 there first. css/tokens.css is that repo's build/css/tokens.css: never edit
 it here. -->
 
-# davidcasr design system — shared rules (v1.0)
+# davidcasr design system — shared rules (v1.1)
 
 The rules for everything published under the davidcasr personal brand.
 Change them in davidcasr-design-system first, then mirror them here.
@@ -98,20 +98,12 @@ literal, within the scale below.
   offset 2px.
 - Color never carries meaning alone.
 
-## Known debt (v1.0)
+## Accepted exceptions and known debt
 
-Measured on davidcasr.github.io when the system was extracted. It is
-documented, not approved: don't copy it into new code, and don't report it
-as a new violation.
+Decided for davidcasr.github.io in v1.1. Don't report them as new
+violations, and don't extend them to new components.
 
 - `--on-orange` over `--orange` is 3.8:1 (`.btn-orange`, `.nav-cta`), and
-  3:1 on hover. `--black` over `--orange` would be 5.3:1.
-- `--white-faint` on informative text: `.exp-period`, `.edu-note`,
-  `.proj-type`, `.pub-year`, `.pub-venue`, `.cc-label`, `.social-label`,
-  `.footer-copy`, `.timeline-label`.
-- Text dimmed with opacity: `.proj-num` (1.9:1), `.step-num` (2.3:1),
-  `.edu-year` (3:1).
-- Mono text at 8–9px: `.proj-status`, `.proj-num`, `.proj-type`,
-  `.proj-tag`, `.edu-year`, `.edu-badge`, `.pub-link`, `.lang-toggle`,
-  `.hero-scroll span`.
-- No `:focus-visible` styles and no `prefers-reduced-motion` support.
+  3:1 on hover. Kept on purpose: white text is part of the button's look.
+- The site's existing animations ignore `prefers-reduced-motion`. Kept as
+  is; the rule above still applies to new motion.

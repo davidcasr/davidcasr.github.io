@@ -27,7 +27,7 @@ changed if you weren't told:
 7. On the website, every new visible string exists in `data-es` and
    `data-en`.
 
-Items listed under "Known debt" are not new violations: skip them, unless
+Items listed under "Accepted exceptions and known debt" are not new violations: skip them, unless
 the change copies the same problem somewhere else.
 
 Report violations with exact file and line, and the token or rule that
